@@ -1,0 +1,71 @@
+body {
+  background-color: rgb(171, 171, 154);
+  font-family: Arial, serif;
+}
+button{color: #788763;}
+h1 {
+  color: rgb(29, 17, 17);
+}
+.product-card {
+  box-sizing: border-box;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: box-shadow 0.3s, transform 0.3s;
+  padding: 18px;
+  width: 90%;
+  max-width: 420px;
+  margin: 28px auto;
+  text-align: center; /* default for small screens */
+}
+.product-image {
+  display: block;
+  margin: 0 auto 16px;
+  width: 100%;
+  max-width: 300px; /* won't grow larger than original */
+  height: auto; /* preserve aspect ratio */
+  border-radius: 8px;
+  object-fit: cover;
+}
+.product-card:hover {
+box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+transform: translateY(-4px) scale(1.03);
+}
+.product-buy {
+  display: inline-block;
+  text-decoration: none; /* убираем подчёркивание ссылки */
+  background: #2e8b57;
+  color: #fff;
+  border: none; /* или '1px solid transparent' при необходимости */
+  border-radius: 6px; /* небольшое скругление для гладкого прямоугольника */
+  padding: 12px 26px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+.product-buy:focus {
+  outline: 3px solid rgba(142,208,163,0.6);
+  outline-offset: 2px;
+}
+.product-buy:hover {
+background: #226644;
+transform: scale(1.07);
+}
+
+/* Keep vertical layout on all screen sizes: image above info */
+@media (min-width: 700px) {
+  .product-card {
+    max-width: 700px;
+    padding: 22px;
+    text-align: center;
+  }
+  .product-image {
+    margin: 0 auto 18px;
+    max-width: 420px;
+    width: 100%;
+  }
+  .product-buy {
+    font-size: 16px;
+    padding: 12px 26px;
+  }
+}
